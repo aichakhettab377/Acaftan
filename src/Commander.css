@@ -1,0 +1,70 @@
+.commande {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 5%;
+    box-sizing: border-box;
+    background-color: #fffaf5;
+}
+
+.commande h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 45px;
+    color: black;
+    margin-bottom: 40px;
+}
+
+.commande form {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.commande label {
+    font-size: 18px;
+    color: black;
+}
+
+.commande input {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+
+
+.commande button {
+    background-color: black;
+    color: white;
+    padding: 16px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.commande button:hover {
+    background-color: #777;
+}
+
+@media (max-width: 600px) {
+    .commande {
+        padding: 25px 20px;
+    }
+
+    .commande h1 {
+        font-size: 32px;
+    }
+}
